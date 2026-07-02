@@ -1,0 +1,61 @@
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+}
+main{
+    flex: 1;
+}
+
+nav {
+    background-color: gold;
+    color: black;
+    height: 5rem;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    font-size: xx-large;
+    align-items: center;
+
+}
+
+.carrito_img{
+    width: 3rem;
+    height: 3rem;
+}
+.carrito_a{
+    padding-right: 5rem;
+}
+.detail-conteiner{
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 30px;
+    display: flex;
+    gap: 40px;
+    border-radius: 8px;
+}
+.detail-img{
+    width: 100%;
+    max-width: 500px;
+    height: 500px;
+    display: block;
+    margin: auto;
+}
+.detail-info{
+    flex: 1;
+}
+.detail-h1{
+
+}
+.detail-h2{
+    font-size: 42px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+.detail-p{
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 30px;
+    border-radius: 8px;
+}
